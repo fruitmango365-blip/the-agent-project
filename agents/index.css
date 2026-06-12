@@ -1,0 +1,183 @@
+.agent-card {
+  background: #fff;
+  border: 0.5px solid #e0e0e0;
+  border-radius: 12px;
+  overflow: hidden;
+  width: 320px;
+  font-family: sans-serif;
+}
+
+/* Header */
+.card-header {
+  background: #f7f7f5;
+  border-bottom: 0.5px solid #e0e0e0;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #eeedfe;
+  color: #3c3489;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 500;
+  border: 0.5px solid #e0e0e0;
+  flex-shrink: 0;
+}
+
+.agent-name {
+  font-size: 15px;
+  font-weight: 500;
+  margin: 0 0 2px;
+  color: #111;
+}
+
+.agent-codename {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: #888;
+  margin: 0;
+  font-family: monospace;
+}
+
+.badge-num {
+  margin-left: auto;
+  font-size: 11px;
+  font-family: monospace;
+  color: #aaa;
+  background: #fff;
+  border: 0.5px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 3px 8px;
+  white-space: nowrap;
+}
+
+/* Body */
+.card-body {
+  padding: 16px 20px;
+}
+
+.info-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-size: 13px;
+  color: #555;
+}
+
+.info-row i {
+  font-size: 15px;
+  color: #aaa;
+}
+
+.age {
+  margin-left: auto;
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* Status badge */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-left: auto;
+}
+
+.status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.status-active {
+  background: #eaf3de;
+  color: #3b6d11;
+}
+.status-active .status-dot {
+  background: #639922;
+}
+.status-undercover {
+  background: #faeeda;
+  color: #854f0b;
+}
+.status-undercover .status-dot {
+  background: #ba7517;
+}
+.status-retired {
+  background: #f1efe8;
+  color: #5f5e5a;
+}
+.status-retired .status-dot {
+  background: #888780;
+}
+.status-training {
+  background: #e6f1fb;
+  color: #185fa5;
+}
+.status-training .status-dot {
+  background: #378add;
+}
+
+/* Skills */
+.skills-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.skill-pill {
+  font-size: 11px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 0.5px solid #e0e0e0;
+  color: #666;
+  background: #f7f7f5;
+}
+
+/* Footer */
+.card-footer {
+  border-top: 0.5px solid #e0e0e0;
+  padding: 12px 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.hour-block {
+  text-align: center;
+}
+
+.border-x {
+  border-left: 0.5px solid #e0e0e0;
+  border-right: 0.5px solid #e0e0e0;
+}
+
+.hour-val {
+  font-size: 16px;
+  font-weight: 500;
+  color: #111;
+  display: block;
+}
+
+.hour-lbl {
+  font-size: 10px;
+  color: #aaa;
+  display: block;
+  margin-top: 1px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
