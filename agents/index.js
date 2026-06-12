@@ -344,7 +344,7 @@ arabianAgents.forEach((agent) => {
     <div class="hour-block">
       <span class="hour-val">${agent.Hours.weeklyHours}</span>
       <span class="hour-lbl">Monthly</span>
-      <span class="hour-val">${agent.Hours.monthlyHoursHours}</span>
+      <span class="hour-val">${agent.Hours.monthlyHours}</span>
     </div>
   </div>
 </div>`;
